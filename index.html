@@ -1,1 +1,238 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Closet Demo</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f3ee;
+  color: #2d241e;
+}
+
+header {
+  background: #2d241e;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #ead8c4, #fffaf5);
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #2d241e;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+
+section {
+  padding: 45px 6%;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.product {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.product-image {
+  height: 230px;
+  background: #ded3c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info h3 {
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+footer {
+  background: #2d241e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.login {
+  max-width: 400px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.login input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #2d241e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+#message {
+  margin-top: 12px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FASHION CLOSET</div>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#login">Owner Login</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Discover Your Style</h1>
+  <p>A modern online boutique demonstration.</p>
+  <a class="button" href="#shop">Shop Collection</a>
+</div>
+
+<section id="shop">
+  <h2>Featured Collection</h2>
+
+  <div class="products">
+
+    <div class="product">
+      <div class="product-image">👗</div>
+      <div class="product-info">
+        <h3>Elegant Dress</h3>
+        <p>Classic boutique style.</p>
+        <div class="price">₦25,000</div>
+        <a class="button" href="#">View Item</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="product-image">👜</div>
+      <div class="product-info">
+        <h3>Classic Handbag</h3>
+        <p>Simple and stylish.</p>
+        <div class="price">₦18,000</div>
+        <a class="button" href="#">View Item</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <div class="product-image">👠</div>
+      <div class="product-info">
+        <h3>Fashion Heels</h3>
+        <p>Designed for special occasions.</p>
+        <div class="price">₦22,000</div>
+        <a class="button" href="#">View Item</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="login">
+  <h2>Demo Owner Login</h2>
+
+  <div class="login">
+    <input type="email" id="email" placeholder="Owner email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Log In</button>
+    <div id="message"></div>
+  </div>
+</section>
+
+<footer>
+  <p>Fashion Closet Demo</p>
+  <p>Independent website prototype</p>
+</footer>
+
+<script>
+function login() {
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+  const message = document.getElementById("message");
+
+  if (email === "owner@demo.com" && password === "demo123") {
+    message.textContent = "Demo login successful!";
+  } else {
+    message.textContent = "Incorrect demo login details.";
+  }
+}
+</script>
+
+</body>
+</html>
